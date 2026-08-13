@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/bontie.db
+data/*.db-journal
+.pytest_cache/
+*.egg-info/
+.idea/
+.vscode/
